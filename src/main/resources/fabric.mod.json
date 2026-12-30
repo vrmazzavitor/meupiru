@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "navio",
+  "version": "3.0.0",
+  "name": "Navio de Blocos",
+  "environment": "*",
+  "entrypoints": { "main": ["navio.NavioMod"] },
+  "depends": { "minecraft": ">=26.4", "fabricloader": ">=0.20.0", "fabric-api": "*" }
+}
